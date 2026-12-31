@@ -449,4 +449,4 @@ Because this adapter is a derivative of the GPL-3.0 GoogleFindMyTools work
 credited above, it is licensed under the **GNU General Public License v3.0**
 — see the full text in [LICENSE](LICENSE).
 
-Copyright (c) 2026 Maik Ries <iobroker@ne-xt.de>
+Copyright (c) 2026-2027 Maik Ries <iobroker@ne-xt.de>
