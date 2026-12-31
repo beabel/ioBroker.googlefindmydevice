@@ -1,5 +1,5 @@
 ioBroker.googlefindmydevice
-Copyright (c) 2026 Maik Ries <iobroker@ne-xt.de>
+Copyright (c) 2026-2027 Maik Ries <iobroker@ne-xt.de>
 
 This program includes a Node.js port of cryptographic routines described in
 leonboe1/GoogleFindMyTools (https://github.com/leonboe1/GoogleFindMyTools),
